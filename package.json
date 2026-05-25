@@ -1,0 +1,31 @@
+{
+  "name": "color-palette-generator",
+  "version": "1.0.0",
+  "description": "A command-line tool for generating beautiful color palettes with various color schemes and export formats",
+  "main": "index.js",
+  "bin": {
+    "color-palette": "./bin/color-palette.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "color",
+    "palette",
+    "generator",
+    "cli",
+    "design",
+    "color-scheme",
+    "hex",
+    "rgb",
+    "hsl",
+    "css",
+    "tailwind"
+  ],
+  "author": "technicalanalysis00005-cell",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/technicalanalysis00005-cell/color-palette-generator.git"
+  }
+}
